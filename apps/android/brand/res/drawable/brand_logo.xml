@@ -1,14 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The sign-in screen's logo: the example mark, replaced by a publisher. -->
+<!-- SinergIA: S blanca sobre círculo con degradado verde (logo de la pantalla de inicio de sesión). -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="40dp"
     android:height="40dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <path android:pathData="M54,6a48,48 0 1 1 0,96a48,48 0 1 1 0,-96z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="18" android:startY="10"
+                android:endX="90" android:endY="98">
+                <item android:offset="0" android:color="#FF1E8C55" />
+                <item android:offset="0.55" android:color="#FF14663E" />
+                <item android:offset="1" android:color="#FF0B3F26" />
+            </gradient>
+        </aapt:attr>
+    </path>
     <path
-        android:fillColor="#2f3a4a"
-        android:pathData="M38,30h32a10,10 0 0 1 10,10v22a10,10 0 0 1 -10,10H54l-12,10v-10h-4a10,10 0 0 1 -10,-10V40a10,10 0 0 1 10,-10z" />
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M44,51a3.5,3.5 0 1 1 0,0.01zM54,51a3.5,3.5 0 1 1 0,0.01zM64,51a3.5,3.5 0 1 1 0,0.01z" />
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54.25 82C67.62 82 75.77 75.56 75.77 65.11C75.77 56.95 70.64 52.18 59.06 49.74L53.85 48.61C47.19 47.15 44.5 45.3 44.5 41.95C44.5 37.98 48.39 35.21 53.93 35.21C59.75 35.21 63.58 38.38 63.98 43.51H74.46C74.14 32.59 66.38 26 53.89 26C41.55 26 33.28 32.63 33.28 42.49C33.28 50.25 38.49 55.24 49.23 57.57L54.95 58.81C61.83 60.3 64.67 62.34 64.67 65.83C64.67 70.06 60.55 72.79 54.33 72.79C47.37 72.79 43.19 69.29 43.04 63.32H32.23C32.23 75.12 40.35 82 54.25 82Z" />
 </vector>
