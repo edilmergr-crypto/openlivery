@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- SinergIA: S blanca sobre degradado verde; la S sola en los íconos temáticos. -->
+<!-- SinergIA: nudo menta sobre fondo verde oscuro; solo las cintas en los íconos temáticos. -->
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
     <background android:drawable="@drawable/ic_launcher_background" />
     <foreground android:drawable="@drawable/ic_launcher_foreground" />

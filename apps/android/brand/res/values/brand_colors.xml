@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Verde de marca de Sinergia Estratégica; respaldo detrás del ícono adaptativo. -->
-    <color name="launcher_background">#14663E</color>
+    <!-- Verde del logo de SinergIA; respaldo detrás del ícono adaptativo. -->
+    <color name="launcher_background">#114A34</color>
 </resources>
